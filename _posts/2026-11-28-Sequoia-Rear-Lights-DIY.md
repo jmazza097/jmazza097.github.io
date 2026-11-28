@@ -4,7 +4,6 @@ description: "How I added switch-controlled white rear lights and red brake ring
 aside: true
 image: "/assets/pictures/sequoia-rear-lights/finished-rear-view.jpg"
 categories:
-  - Cars
   - Sequoia
 ---
 
