@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1230" viewBox="0 0 1100 1230" role="img" aria-labelledby="title desc">
+  <title id="title">2008 Sequoia rear lights and dashcam wiring overview</title>
+  <desc id="desc">Fuse 31 feeds the cabin switch and USB converter through a shared added 7.5 amp fuse. Fuse 24 feeds the switch backlight through an added 3 amp fuse. The switch directly feeds both white centers in parallel. Each red ring receives its own local brake-light tap. The switch and USB converter share the dashboard ground. On each side at the rear, the white center and red ring have separate ground wires that join the same chassis ground behind the tail-light trim.</desc>
+  <defs>
+    <marker id="brake-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#b13e52"/>
+    </marker>
+    <style>
+      text { font-family: Arial, sans-serif; font-weight: 400; fill: #203043; }
+      .label { font-size: 20px; }
+      .small { font-size: 17px; }
+      .heading { font-size: 24px; }
+      .box { fill: white; stroke: #52667b; stroke-width: 1.5; rx: 10; }
+      .wire { fill: none; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect width="1100" height="1230" rx="12" fill="#ffffff"/>
+  <text x="40" y="42" font-size="29">Rear lights + dashcam</text>
+  <text x="40" y="74" class="small">2008 Toyota Sequoia Limited · functional overview from my install sketch</text>
+
+  <rect x="30" y="100" width="1040" height="350" rx="14" fill="#f0f4f8"/>
+  <text x="55" y="135" class="heading">Front / dashboard</text>
+
+  <path d="M295 225H425 M350 225V300H175V320" class="wire" stroke="#ae6216"/>
+  <circle cx="350" cy="225" r="6" fill="#ae6216"/>
+  <path d="M755 225H675" class="wire" stroke="#7356a1"/>
+  <path d="M295 360H425" class="wire" stroke="#52717a"/>
+  <path d="M550 285V300H710V430H550V540" class="wire" stroke="#2473b5"/>
+
+  <rect x="55" y="170" width="240" height="110" class="box"/>
+  <text x="75" y="201" class="label">Fuse 31 / CIG tap</text>
+  <text x="75" y="230" class="small">Shared accessory branch</text>
+  <text x="75" y="257" class="label">Added fuse: 7.5 A</text>
+
+  <rect x="425" y="170" width="250" height="115" class="box"/>
+  <text x="550" y="205" text-anchor="middle" class="label">Cabin switch</text>
+  <text x="550" y="235" text-anchor="middle" class="small">Directly switches white lights</text>
+  <text x="550" y="262" text-anchor="middle" class="small">No added relay</text>
+
+  <rect x="755" y="170" width="290" height="110" class="box"/>
+  <text x="775" y="201" class="label">Fuse 24 / TAIL tap</text>
+  <text x="775" y="230" class="small">Switch backlight supply</text>
+  <text x="775" y="257" class="label">Added fuse: 3 A</text>
+
+  <rect x="55" y="320" width="240" height="80" class="box"/>
+  <text x="175" y="352" text-anchor="middle" class="label">USB converter</text>
+  <text x="175" y="380" text-anchor="middle" class="small">Vehicle voltage → 5 V USB</text>
+  <rect x="425" y="320" width="250" height="80" class="box"/>
+  <text x="550" y="352" text-anchor="middle" class="label">Dashcam</text>
+  <text x="550" y="380" text-anchor="middle" class="small">Motion wake-up</text>
+
+  <!-- Matching GND-DASH labels identify the same dashboard ground point. -->
+  <path d="M675 265H735V385 M718 385H752 M724 394H746 M730 403H740" class="wire" stroke="#303840"/>
+  <text x="760" y="366" class="small">Switch ground</text>
+  <text x="760" y="393" class="small">GND-DASH</text>
+  <path d="M175 400V420 M158 420H192 M164 429H186 M170 438H180" class="wire" stroke="#303840"/>
+  <text x="205" y="438" class="small">USB ground · GND-DASH</text>
+
+  <rect x="30" y="470" width="1040" height="660" rx="14" fill="#f0f4f8"/>
+  <text x="55" y="507" class="heading">Rear lights and shared grounds</text>
+  <path d="M550 470V540H230V600 M550 540H750V600" class="wire" stroke="#2473b5"/>
+  <circle cx="550" cy="540" r="6" fill="#2473b5"/>
+  <text x="550" y="573" text-anchor="middle" class="small">Tee to both white centers</text>
+  <path d="M550 590V1100" stroke="#c9d3de" stroke-width="1.5" stroke-dasharray="6 8"/>
+
+  <!-- LEFT: independent white and brake feeds; joined ground returns. -->
+  <rect x="90" y="600" width="280" height="80" class="box"/>
+  <text x="230" y="633" text-anchor="middle" class="label">Left white LED center</text>
+  <text x="230" y="661" text-anchor="middle" class="small">Power from cabin switch</text>
+  <rect x="90" y="720" width="280" height="70" class="box"/>
+  <text x="230" y="749" text-anchor="middle" class="label">Left factory brake wire</text>
+  <text x="230" y="776" text-anchor="middle" class="small">Red · O21, terminal 3</text>
+  <path d="M230 790V824" class="wire" stroke="#b13e52" marker-end="url(#brake-arrow)"/>
+  <text x="245" y="815" class="small">T-tap wire</text>
+  <rect x="90" y="830" width="280" height="80" class="box"/>
+  <text x="230" y="876" text-anchor="middle" class="label">Left red brake ring</text>
+  <path d="M370 640H450V960H230V1000 M370 870H450" class="wire" stroke="#303840"/>
+  <circle cx="450" cy="870" r="6" fill="#303840"/>
+  <text x="385" y="626" class="small">GND</text>
+  <text x="385" y="855" class="small">GND</text>
+  <path d="M210 1000H250 M217 1010H243 M224 1020H236" class="wire" stroke="#303840"/>
+  <text x="230" y="1053" text-anchor="middle" class="label">Shared left chassis ground</text>
+  <text x="230" y="1083" text-anchor="middle" class="small">Inside, behind left tail-light trim</text>
+
+  <!-- RIGHT: independent white and brake feeds; joined ground returns. -->
+  <rect x="610" y="600" width="280" height="80" class="box"/>
+  <text x="750" y="633" text-anchor="middle" class="label">Right white LED center</text>
+  <text x="750" y="661" text-anchor="middle" class="small">Power from cabin switch</text>
+  <rect x="610" y="720" width="280" height="70" class="box"/>
+  <text x="750" y="749" text-anchor="middle" class="label">Right factory brake wire</text>
+  <text x="750" y="776" text-anchor="middle" class="small">Red · O20, terminal 3</text>
+  <path d="M750 790V824" class="wire" stroke="#b13e52" marker-end="url(#brake-arrow)"/>
+  <text x="765" y="815" class="small">T-tap wire</text>
+  <rect x="610" y="830" width="280" height="80" class="box"/>
+  <text x="750" y="876" text-anchor="middle" class="label">Right red brake ring</text>
+  <path d="M890 640H970V960H750V1000 M890 870H970" class="wire" stroke="#303840"/>
+  <circle cx="970" cy="870" r="6" fill="#303840"/>
+  <text x="905" y="626" class="small">GND</text>
+  <text x="905" y="855" class="small">GND</text>
+  <path d="M730 1000H770 M737 1010H763 M744 1020H756" class="wire" stroke="#303840"/>
+  <text x="750" y="1053" text-anchor="middle" class="label">Shared right chassis ground</text>
+  <text x="750" y="1083" text-anchor="middle" class="small">Inside, behind right tail-light trim</text>
+
+  <text x="40" y="1167" class="small">Black lines = ground wires. White centers and red rings share a chassis ground on each side.</text>
+  <text x="40" y="1198" class="small">GND-DASH = shared dashboard ground. Other line colors show functions, not installed wire colors.</text>
+</svg>
